@@ -1,0 +1,1078 @@
+{
+  "contacts": [
+    {
+      "id": "AP-1",
+      "name": {
+        "first": "John",
+        "last": "Martin"
+      },
+      "email": null,
+      "email_status": "guessed",
+      "title": "Director of IT",
+      "organization": {
+        "name": "Riverbank Insurance",
+        "website_url": "riverbank-ins.com",
+        "estimated_num_employees": 2727,
+        "industry": "insurance"
+      },
+      "phone_numbers": [
+        "+1-669-117-0307"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/john-martin-9464",
+      "country": "United States",
+      "city": "Chicago"
+    },
+    {
+      "id": "AP-2",
+      "name": {
+        "first": "Omar",
+        "last": "Nair"
+      },
+      "email": "onair@tradewind.shop",
+      "email_status": "unavailable",
+      "title": "CISO",
+      "organization": {
+        "name": "Tradewind Commerce",
+        "website_url": "https://www.tradewind.shop/",
+        "estimated_num_employees": 75,
+        "industry": "e-commerce"
+      },
+      "phone_numbers": [
+        "04388816912"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/omar-nair-7812",
+      "country": "United Kingdom",
+      "city": "Manchester"
+    },
+    {
+      "id": "AP-3",
+      "name": {
+        "first": "Vikram",
+        "last": "Silva"
+      },
+      "email": "vikram.silva@kuberapay.io",
+      "email_status": "guessed",
+      "title": "Data Protection Officer",
+      "organization": {
+        "name": "Kubera Pay",
+        "website_url": "https://www.kuberapay.io/",
+        "estimated_num_employees": 136,
+        "industry": "fintech"
+      },
+      "phone_numbers": [],
+      "linkedin_url": "https://www.linkedin.com/in/vikram-silva-4811",
+      "country": "Germany",
+      "city": "Berlin"
+    },
+    {
+      "id": "AP-4",
+      "name": {
+        "first": "Christopher",
+        "last": "Murphy"
+      },
+      "email": "christopher@carenest.co",
+      "email_status": "verified",
+      "title": "Founder",
+      "organization": {
+        "name": "Carenest",
+        "website_url": "carenest.co",
+        "estimated_num_employees": 66,
+        "industry": "healthtech"
+      },
+      "phone_numbers": [
+        "+1 160 3762152"
+      ],
+      "linkedin_url": null,
+      "country": "United States",
+      "city": "Boston"
+    },
+    {
+      "id": "AP-5",
+      "name": {
+        "first": "Julia",
+        "last": "Nair"
+      },
+      "email": null,
+      "email_status": "unavailable",
+      "title": "CEO & Co-Founder",
+      "organization": {
+        "name": "Datahive",
+        "website_url": "https://www.datahive.io/",
+        "estimated_num_employees": 223,
+        "industry": "saas"
+      },
+      "phone_numbers": [
+        "00658857189034"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/julia-nair-3749",
+      "country": "Singapore",
+      "city": "Singapore"
+    },
+    {
+      "id": "AP-6",
+      "name": {
+        "first": "Felix",
+        "last": "Richter"
+      },
+      "email": "felix.richter@quantora.io",
+      "email_status": "unavailable",
+      "title": "Software Engineer",
+      "organization": {
+        "name": "Quantora",
+        "website_url": "www.quantora.io",
+        "estimated_num_employees": 1870,
+        "industry": "fintech"
+      },
+      "phone_numbers": [
+        ""
+      ],
+      "linkedin_url": null,
+      "country": "United States",
+      "city": "San Francisco"
+    },
+    {
+      "id": "AP-7",
+      "name": {
+        "first": "Samuel",
+        "last": "Dubois"
+      },
+      "email": "samuel.dubois@lumenpay.com",
+      "email_status": "verified",
+      "title": "Software Engineer",
+      "organization": {
+        "name": "Lumenpay",
+        "website_url": "http://lumenpay.com",
+        "estimated_num_employees": 361,
+        "industry": "fintech"
+      },
+      "phone_numbers": [
+        "00555453955087"
+      ],
+      "linkedin_url": null,
+      "country": "Brazil",
+      "city": "São Paulo"
+    },
+    {
+      "id": "AP-8",
+      "name": {
+        "first": "Emma",
+        "last": "Johnson"
+      },
+      "email": "emma_johnson@paystreamlabs.com",
+      "email_status": "verified",
+      "title": "Head of Security",
+      "organization": {
+        "name": "Paystream Labs",
+        "website_url": "http://paystreamlabs.com",
+        "estimated_num_employees": 111,
+        "industry": "fintech"
+      },
+      "phone_numbers": [],
+      "linkedin_url": null,
+      "country": "United States",
+      "city": "New York"
+    },
+    {
+      "id": "AP-9",
+      "name": {
+        "first": "Omar",
+        "last": "Wagner"
+      },
+      "email": "omar@ledgerline.com",
+      "email_status": "unavailable",
+      "title": "CTO",
+      "organization": {
+        "name": "Ledgerline",
+        "website_url": "ledgerline.com",
+        "estimated_num_employees": 99,
+        "industry": "fintech"
+      },
+      "phone_numbers": [
+        "(891) 585-5124"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/omar-wagner-2307",
+      "country": "United Kingdom",
+      "city": "London"
+    },
+    {
+      "id": "AP-10",
+      "name": {
+        "first": "Omar",
+        "last": "Patel"
+      },
+      "email": "omar.patel@lumenpay.com",
+      "email_status": "verified",
+      "title": "CISO",
+      "organization": {
+        "name": "Lumenpay",
+        "website_url": "https://www.lumenpay.com/",
+        "estimated_num_employees": 384,
+        "industry": "fintech"
+      },
+      "phone_numbers": [
+        ""
+      ],
+      "linkedin_url": null,
+      "country": "Brazil",
+      "city": "São Paulo"
+    },
+    {
+      "id": "AP-11",
+      "name": {
+        "first": "Isabel",
+        "last": "Sharma"
+      },
+      "email": "isharma@brightpath.ai",
+      "email_status": "verified",
+      "title": "GRC Analyst",
+      "organization": {
+        "name": "Brightpath Analytics",
+        "website_url": "http://brightpath.ai",
+        "estimated_num_employees": 257,
+        "industry": "saas"
+      },
+      "phone_numbers": [
+        "07102065818"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/isabel-sharma-7304",
+      "country": "United States",
+      "city": "Austin"
+    },
+    {
+      "id": "AP-12",
+      "name": {
+        "first": "Thomas",
+        "last": "Novak"
+      },
+      "email": "thomas@greenloop.energy",
+      "email_status": "verified",
+      "title": "Data Protection Officer",
+      "organization": {
+        "name": "Greenloop Energy",
+        "website_url": "http://greenloop.energy",
+        "estimated_num_employees": 736,
+        "industry": "energy"
+      },
+      "phone_numbers": [
+        "00618135960271"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/thomas-novak-3085",
+      "country": "Australia",
+      "city": "Sydney"
+    },
+    {
+      "id": "AP-13",
+      "name": {
+        "first": "John",
+        "last": "Nair"
+      },
+      "email": "john.nair@insurely.eu",
+      "email_status": "verified",
+      "title": "Marketing Manager",
+      "organization": {
+        "name": "Insurely",
+        "website_url": "http://insurely.eu",
+        "estimated_num_employees": 266,
+        "industry": "insurance"
+      },
+      "phone_numbers": [
+        ""
+      ],
+      "linkedin_url": null,
+      "country": "France",
+      "city": "Paris"
+    },
+    {
+      "id": "AP-14",
+      "name": {
+        "first": "Rahul",
+        "last": "Müller"
+      },
+      "email": "rahul@alpenwerk.at",
+      "email_status": "guessed",
+      "title": "Engineering Manager",
+      "organization": {
+        "name": "Alpenwerk Software",
+        "website_url": "http://alpenwerk.at",
+        "estimated_num_employees": 42,
+        "industry": "saas"
+      },
+      "phone_numbers": [
+        ""
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/rahul-mueller-6947",
+      "country": "Austria",
+      "city": "Vienna"
+    },
+    {
+      "id": "AP-15",
+      "name": {
+        "first": "Christopher",
+        "last": "Novak"
+      },
+      "email": "christopher@tessaract.tech",
+      "email_status": "guessed",
+      "title": "Geschäftsführer",
+      "organization": {
+        "name": "Tessaract Robotics",
+        "website_url": "https://www.tessaract.tech/",
+        "estimated_num_employees": 945,
+        "industry": "manufacturing"
+      },
+      "phone_numbers": [
+        ""
+      ],
+      "linkedin_url": null,
+      "country": "Germany",
+      "city": "Stuttgart"
+    },
+    {
+      "id": "AP-16",
+      "name": {
+        "first": "Meera",
+        "last": "Wong"
+      },
+      "email": "meera.wong@lumenpay.com",
+      "email_status": "unavailable",
+      "title": "Security Engineer",
+      "organization": {
+        "name": "Lumenpay",
+        "website_url": "lumenpay.com",
+        "estimated_num_employees": 270,
+        "industry": "fintech"
+      },
+      "phone_numbers": [
+        ""
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/meera-wong-2729",
+      "country": "Brazil",
+      "city": "São Paulo"
+    },
+    {
+      "id": "AP-17",
+      "name": {
+        "first": "Oskar",
+        "last": "Davies"
+      },
+      "email": "oskar.davies@orbitly.app",
+      "email_status": "guessed",
+      "title": "Head of Compliance",
+      "organization": {
+        "name": "Orbitly",
+        "website_url": "orbitly.app",
+        "estimated_num_employees": 54,
+        "industry": "saas"
+      },
+      "phone_numbers": [
+        "0011251775337"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/oskar-davies-5011",
+      "country": "Canada",
+      "city": "Toronto"
+    },
+    {
+      "id": "AP-18",
+      "name": {
+        "first": "Katherine",
+        "last": "Becker"
+      },
+      "email": "katherine@riverbank-ins.com",
+      "email_status": "verified",
+      "title": "Head of Compliance",
+      "organization": {
+        "name": "Riverbank Insurance",
+        "website_url": "www.riverbank-ins.com",
+        "estimated_num_employees": 3794,
+        "industry": "insurance"
+      },
+      "phone_numbers": [
+        "06005031966"
+      ],
+      "linkedin_url": null,
+      "country": "United States",
+      "city": "Chicago"
+    },
+    {
+      "id": "AP-19",
+      "name": {
+        "first": "Ingrid",
+        "last": "Silva"
+      },
+      "email": "ingrid_silva@codecraft.studio",
+      "email_status": "unavailable",
+      "title": "Senior DevOps Engineer",
+      "organization": {
+        "name": "Codecraft Studio",
+        "website_url": "http://codecraft.studio",
+        "estimated_num_employees": 7,
+        "industry": "agency"
+      },
+      "phone_numbers": [
+        "(643) 676-7292"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/ingrid-silva-7971",
+      "country": "India",
+      "city": "Pune"
+    },
+    {
+      "id": "AP-20",
+      "name": {
+        "first": "Clara",
+        "last": "Smith"
+      },
+      "email": "clara.smith@datahive.io",
+      "email_status": "guessed",
+      "title": "Software Engineer",
+      "organization": {
+        "name": "Datahive",
+        "website_url": "https://www.datahive.io/",
+        "estimated_num_employees": 249,
+        "industry": "saas"
+      },
+      "phone_numbers": [],
+      "linkedin_url": "https://www.linkedin.com/in/clara-smith-5051",
+      "country": "Singapore",
+      "city": "Singapore"
+    },
+    {
+      "id": "AP-21",
+      "name": {
+        "first": "Elias",
+        "last": "Wagner"
+      },
+      "email": "elias.wagner@insurely.eu",
+      "email_status": "verified",
+      "title": "Engineering Manager",
+      "organization": {
+        "name": "Insurely",
+        "website_url": "https://www.insurely.eu/",
+        "estimated_num_employees": 230,
+        "industry": "insurance"
+      },
+      "phone_numbers": [],
+      "linkedin_url": "https://www.linkedin.com/in/elias-wagner-5033",
+      "country": "France",
+      "city": "Paris"
+    },
+    {
+      "id": "AP-22",
+      "name": {
+        "first": "Lucas",
+        "last": "Müller"
+      },
+      "email": "lucas.mueller@quantora.io",
+      "email_status": "unavailable",
+      "title": "Chief Information Security Officer",
+      "organization": {
+        "name": "Quantora",
+        "website_url": "http://quantora.io",
+        "estimated_num_employees": 1786,
+        "industry": "fintech"
+      },
+      "phone_numbers": [
+        "+1 658 1604451"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/lucas-mueller-7049",
+      "country": "United States",
+      "city": "San Francisco"
+    },
+    {
+      "id": "AP-23",
+      "name": {
+        "first": "Alexander",
+        "last": "Silva"
+      },
+      "email": "alexander.silva@securon.io",
+      "email_status": "verified",
+      "title": "Head of Operations",
+      "organization": {
+        "name": "Securon",
+        "website_url": "securon.io",
+        "estimated_num_employees": 181,
+        "industry": "security"
+      },
+      "phone_numbers": [],
+      "linkedin_url": "https://www.linkedin.com/in/alexander-silva-3223",
+      "country": "United States",
+      "city": "Denver"
+    },
+    {
+      "id": "AP-24",
+      "name": {
+        "first": "Christopher",
+        "last": "Patel"
+      },
+      "email": "christopher_patel@paystreamlabs.com",
+      "email_status": "verified",
+      "title": "Chief Information Security Officer",
+      "organization": {
+        "name": "Paystream Labs",
+        "website_url": "www.paystreamlabs.com",
+        "estimated_num_employees": 109,
+        "industry": "fintech"
+      },
+      "phone_numbers": [
+        "+1-462-810-6470"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/christopher-patel-7735",
+      "country": "United States",
+      "city": "New York"
+    },
+    {
+      "id": "AP-25",
+      "name": {
+        "first": "Katherine",
+        "last": "Schmidt"
+      },
+      "email": "katherine.schmidt@datahive.io",
+      "email_status": "guessed",
+      "title": "Engineering Manager",
+      "organization": {
+        "name": "Datahive",
+        "website_url": "datahive.io",
+        "estimated_num_employees": 242,
+        "industry": "saas"
+      },
+      "phone_numbers": [],
+      "linkedin_url": "https://www.linkedin.com/in/katherine-schmidt-2874",
+      "country": "Singapore",
+      "city": "Singapore"
+    },
+    {
+      "id": "AP-26",
+      "name": {
+        "first": "Mateo",
+        "last": "Martin"
+      },
+      "email": "mateo@alpenwerk.at",
+      "email_status": "guessed",
+      "title": "Chief Information Security Officer",
+      "organization": {
+        "name": "Alpenwerk Software",
+        "website_url": "http://alpenwerk.at",
+        "estimated_num_employees": 43,
+        "industry": "saas"
+      },
+      "phone_numbers": [
+        "+43-261-861-2220"
+      ],
+      "linkedin_url": null,
+      "country": "Austria",
+      "city": "Vienna"
+    },
+    {
+      "id": "AP-27",
+      "name": {
+        "first": "Thomas",
+        "last": "Wilson"
+      },
+      "email": "thomas.wilson@orbitly.app",
+      "email_status": "verified",
+      "title": "Head of Security",
+      "organization": {
+        "name": "Orbitly",
+        "website_url": "www.orbitly.app",
+        "estimated_num_employees": 57,
+        "industry": "saas"
+      },
+      "phone_numbers": [
+        ""
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/thomas-wilson-8618",
+      "country": "Canada",
+      "city": "Toronto"
+    },
+    {
+      "id": "AP-28",
+      "name": {
+        "first": "Isabel",
+        "last": "McCarthy"
+      },
+      "email": "isabel@alpenwerk.at",
+      "email_status": "guessed",
+      "title": "Engineering Manager",
+      "organization": {
+        "name": "Alpenwerk Software",
+        "website_url": "http://alpenwerk.at",
+        "estimated_num_employees": 43,
+        "industry": "saas"
+      },
+      "phone_numbers": [],
+      "linkedin_url": "https://www.linkedin.com/in/isabel-mccarthy-9837",
+      "country": "Austria",
+      "city": "Vienna"
+    },
+    {
+      "id": "AP-29",
+      "name": {
+        "first": "Ingrid",
+        "last": "Martin"
+      },
+      "email": "ingrid@greenloop.energy",
+      "email_status": "guessed",
+      "title": "Engineering Manager",
+      "organization": {
+        "name": "Greenloop Energy",
+        "website_url": "www.greenloop.energy",
+        "estimated_num_employees": 743,
+        "industry": "energy"
+      },
+      "phone_numbers": [
+        ""
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/ingrid-martin-9308",
+      "country": "Australia",
+      "city": "Sydney"
+    },
+    {
+      "id": "AP-30",
+      "name": {
+        "first": "Olivia",
+        "last": "Davies"
+      },
+      "email": "olivia.davies@lumenpay.com",
+      "email_status": "verified",
+      "title": "Chief Information Security Officer",
+      "organization": {
+        "name": "Lumenpay",
+        "website_url": "www.lumenpay.com",
+        "estimated_num_employees": 289,
+        "industry": "fintech"
+      },
+      "phone_numbers": [],
+      "linkedin_url": "https://www.linkedin.com/in/olivia-davies-7498",
+      "country": "Brazil",
+      "city": "São Paulo"
+    },
+    {
+      "id": "AP-31",
+      "name": {
+        "first": "Robert",
+        "last": "Schmidt"
+      },
+      "email": "robert_schmidt@pixelmint.agency",
+      "email_status": "verified",
+      "title": "Marketing Manager",
+      "organization": {
+        "name": "Pixelmint Agency",
+        "website_url": "https://www.pixelmint.agency/",
+        "estimated_num_employees": 14,
+        "industry": "agency"
+      },
+      "phone_numbers": [
+        ""
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/robert-schmidt-2137",
+      "country": "Spain",
+      "city": "Madrid"
+    },
+    {
+      "id": "AP-32",
+      "name": {
+        "first": "Ethan",
+        "last": "O'Brien"
+      },
+      "email": "ethan_obrien@mediflow.de",
+      "email_status": "unavailable",
+      "title": "CEO & Co-Founder",
+      "organization": {
+        "name": "Mediflow",
+        "website_url": "http://mediflow.de",
+        "estimated_num_employees": 129,
+        "industry": "healthtech"
+      },
+      "phone_numbers": [
+        ""
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/ethan-obrien-9540",
+      "country": "Germany",
+      "city": "Cologne"
+    },
+    {
+      "id": "AP-33",
+      "name": {
+        "first": "Katherine",
+        "last": "Andersson"
+      },
+      "email": "katherine@greenloop.energy",
+      "email_status": "unavailable",
+      "title": "Marketing Manager",
+      "organization": {
+        "name": "Greenloop Energy",
+        "website_url": "www.greenloop.energy",
+        "estimated_num_employees": 537,
+        "industry": "energy"
+      },
+      "phone_numbers": [],
+      "linkedin_url": null,
+      "country": "Australia",
+      "city": "Sydney"
+    },
+    {
+      "id": "AP-34",
+      "name": {
+        "first": "Noah",
+        "last": "Nowak"
+      },
+      "email": "noah_nowak@mediflow.de",
+      "email_status": "unavailable",
+      "title": "VP Engineering",
+      "organization": {
+        "name": "Mediflow",
+        "website_url": "https://www.mediflow.de/",
+        "estimated_num_employees": 88,
+        "industry": "healthtech"
+      },
+      "phone_numbers": [
+        "+49 672 6323376"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/noah-nowak-8251",
+      "country": "Germany",
+      "city": "Cologne"
+    },
+    {
+      "id": "AP-35",
+      "name": {
+        "first": "William",
+        "last": "Taylor"
+      },
+      "email": "william.taylor@helvetiadata.ch",
+      "email_status": "guessed",
+      "title": "Marketing Manager",
+      "organization": {
+        "name": "Helvetia Data",
+        "website_url": "https://www.helvetiadata.ch/",
+        "estimated_num_employees": 133,
+        "industry": "saas"
+      },
+      "phone_numbers": [],
+      "linkedin_url": "https://www.linkedin.com/in/william-taylor-8744",
+      "country": "Switzerland",
+      "city": "Zurich"
+    },
+    {
+      "id": "AP-36",
+      "name": {
+        "first": "Maximilian",
+        "last": "Johnson"
+      },
+      "email": "maximilian@carenest.co",
+      "email_status": "verified",
+      "title": "Geschäftsführer",
+      "organization": {
+        "name": "Carenest",
+        "website_url": "https://www.carenest.co/",
+        "estimated_num_employees": 84,
+        "industry": "healthtech"
+      },
+      "phone_numbers": [
+        "0019272642635"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/maximilian-johnson-1828",
+      "country": "United States",
+      "city": "Boston"
+    },
+    {
+      "id": "AP-37",
+      "name": {
+        "first": "Grace",
+        "last": "Johnson"
+      },
+      "email": "grace.johnson@medicodex.health",
+      "email_status": "guessed",
+      "title": "VP of Security",
+      "organization": {
+        "name": "Medicodex",
+        "website_url": "www.medicodex.health",
+        "estimated_num_employees": 254,
+        "industry": "healthtech"
+      },
+      "phone_numbers": [
+        "03764684531"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/grace-johnson-6313",
+      "country": "Netherlands",
+      "city": "Amsterdam"
+    },
+    {
+      "id": "AP-38",
+      "name": {
+        "first": "Robert",
+        "last": "Iyer"
+      },
+      "email": "robert_iyer@mediflow.de",
+      "email_status": "verified",
+      "title": "GRC Analyst",
+      "organization": {
+        "name": "Mediflow",
+        "website_url": "www.mediflow.de",
+        "estimated_num_employees": 121,
+        "industry": "healthtech"
+      },
+      "phone_numbers": [],
+      "linkedin_url": "https://www.linkedin.com/in/robert-iyer-5082",
+      "country": "Germany",
+      "city": "Cologne"
+    },
+    {
+      "id": "AP-39",
+      "name": {
+        "first": "Sofia",
+        "last": "Bauer"
+      },
+      "email": "sofia@greenloop.energy",
+      "email_status": "verified",
+      "title": "Data Protection Officer",
+      "organization": {
+        "name": "Greenloop Energy",
+        "website_url": "https://www.greenloop.energy/",
+        "estimated_num_employees": 638,
+        "industry": "energy"
+      },
+      "phone_numbers": [
+        "09254305700"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/sofia-bauer-6967",
+      "country": "Australia",
+      "city": "Sydney"
+    },
+    {
+      "id": "AP-40",
+      "name": {
+        "first": "Omar",
+        "last": "de Vries"
+      },
+      "email": null,
+      "email_status": "verified",
+      "title": "VP Engineering",
+      "organization": {
+        "name": "Polaris Health",
+        "website_url": "https://www.polarishealth.ch/",
+        "estimated_num_employees": 92,
+        "industry": "healthtech"
+      },
+      "phone_numbers": [
+        ""
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/omar-devries-3068",
+      "country": "Switzerland",
+      "city": "Basel"
+    },
+    {
+      "id": "AP-41",
+      "name": {
+        "first": "Michael",
+        "last": "Novak"
+      },
+      "email": "michael.novak@medicodex.health",
+      "email_status": "verified",
+      "title": "Director of IT",
+      "organization": {
+        "name": "Medicodex",
+        "website_url": "https://www.medicodex.health/",
+        "estimated_num_employees": 198,
+        "industry": "healthtech"
+      },
+      "phone_numbers": [],
+      "linkedin_url": "https://www.linkedin.com/in/michael-novak-9751",
+      "country": "Netherlands",
+      "city": "Amsterdam"
+    },
+    {
+      "id": "AP-42",
+      "name": {
+        "first": "Meera",
+        "last": "Murphy"
+      },
+      "email": "mmurphy@brightpath.ai",
+      "email_status": "guessed",
+      "title": "CISO",
+      "organization": {
+        "name": "Brightpath Analytics",
+        "website_url": "https://www.brightpath.ai/",
+        "estimated_num_employees": 376,
+        "industry": "saas"
+      },
+      "phone_numbers": [],
+      "linkedin_url": "https://www.linkedin.com/in/meera-murphy-3504",
+      "country": "United States",
+      "city": "Austin"
+    },
+    {
+      "id": "AP-43",
+      "name": {
+        "first": "Grace",
+        "last": "Patel"
+      },
+      "email": "grace@polarishealth.ch",
+      "email_status": "verified",
+      "title": "Security Engineer",
+      "organization": {
+        "name": "Polaris Health",
+        "website_url": "http://polarishealth.ch",
+        "estimated_num_employees": 109,
+        "industry": "healthtech"
+      },
+      "phone_numbers": [
+        "00418804106298"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/grace-patel-4138",
+      "country": "Switzerland",
+      "city": "Basel"
+    },
+    {
+      "id": "AP-44",
+      "name": {
+        "first": "Clara",
+        "last": "Davies"
+      },
+      "email": "clara.davies@securon.io",
+      "email_status": "unavailable",
+      "title": "HR Business Partner",
+      "organization": {
+        "name": "Securon",
+        "website_url": "https://www.securon.io/",
+        "estimated_num_employees": 140,
+        "industry": "security"
+      },
+      "phone_numbers": [
+        "+1-651-470-0025"
+      ],
+      "linkedin_url": null,
+      "country": "United States",
+      "city": "Denver"
+    },
+    {
+      "id": "AP-45",
+      "name": {
+        "first": "Katherine",
+        "last": "Wilson"
+      },
+      "email": "katherine_wilson@shopkite.com",
+      "email_status": "guessed",
+      "title": "Head of Security",
+      "organization": {
+        "name": "Shopkite",
+        "website_url": "shopkite.com",
+        "estimated_num_employees": 205,
+        "industry": "e-commerce"
+      },
+      "phone_numbers": [
+        ""
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/katherine-wilson-6138",
+      "country": "Germany",
+      "city": "Hamburg"
+    },
+    {
+      "id": "AP-46",
+      "name": {
+        "first": "Laura",
+        "last": "de Vries"
+      },
+      "email": "ldevries@tradewind.shop",
+      "email_status": "guessed",
+      "title": "CISO",
+      "organization": {
+        "name": "Tradewind Commerce",
+        "website_url": "https://www.tradewind.shop/",
+        "estimated_num_employees": 63,
+        "industry": "e-commerce"
+      },
+      "phone_numbers": [
+        "+44 336 7426265"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/laura-devries-3503",
+      "country": "United Kingdom",
+      "city": "Manchester"
+    },
+    {
+      "id": "AP-47",
+      "name": {
+        "first": "Mateo",
+        "last": "de Vries"
+      },
+      "email": "mateo@carenest.co",
+      "email_status": "unavailable",
+      "title": "Platform Engineer",
+      "organization": {
+        "name": "Carenest",
+        "website_url": "www.carenest.co",
+        "estimated_num_employees": 56,
+        "industry": "healthtech"
+      },
+      "phone_numbers": [
+        "08714965789"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/mateo-devries-3724",
+      "country": "United States",
+      "city": "Boston"
+    },
+    {
+      "id": "AP-48",
+      "name": {
+        "first": "Mateo",
+        "last": "Murphy"
+      },
+      "email": "mmurphy@cloudfjord.io",
+      "email_status": "unavailable",
+      "title": "Compliance Manager",
+      "organization": {
+        "name": "Cloudfjord",
+        "website_url": "cloudfjord.io",
+        "estimated_num_employees": 53,
+        "industry": "saas"
+      },
+      "phone_numbers": [
+        "02465443951"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/mateo-murphy-3287",
+      "country": "Sweden",
+      "city": "Stockholm"
+    },
+    {
+      "id": "AP-49",
+      "name": {
+        "first": "Jonas",
+        "last": "Weber"
+      },
+      "email": "jonas_weber@shopkite.com",
+      "email_status": "verified",
+      "title": "Head of Operations",
+      "organization": {
+        "name": "Shopkite",
+        "website_url": "https://www.shopkite.com/",
+        "estimated_num_employees": 150,
+        "industry": "e-commerce"
+      },
+      "phone_numbers": [
+        ""
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/jonas-weber-3579",
+      "country": "Germany",
+      "city": "Hamburg"
+    },
+    {
+      "id": "AP-50",
+      "name": {
+        "first": "John",
+        "last": "Nowak"
+      },
+      "email": "john_nowak@shopkite.com",
+      "email_status": "unavailable",
+      "title": "IT Manager",
+      "organization": {
+        "name": "Shopkite",
+        "website_url": "www.shopkite.com",
+        "estimated_num_employees": 173,
+        "industry": "e-commerce"
+      },
+      "phone_numbers": [
+        "(777) 916-4991"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/john-nowak-3536",
+      "country": "Germany",
+      "city": "Hamburg"
+    }
+  ]
+}

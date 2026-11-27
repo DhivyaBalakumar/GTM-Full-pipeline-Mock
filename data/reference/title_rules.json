@@ -1,0 +1,233 @@
+{
+  "_comment": "Keyword rules that turn free-text job titles into seniority / department / persona. First match wins, so order matters (most specific first).",
+  "abbreviations": {
+    "vp": "vice president",
+    "svp": "senior vice president",
+    "evp": "executive vice president",
+    "sr": "senior",
+    "sr.": "senior",
+    "jr": "junior",
+    "mgr": "manager",
+    "eng": "engineer",
+    "dir": "director",
+    "hd": "head",
+    "infosec": "information security",
+    "sec": "security",
+    "ops": "operations",
+    "grc": "governance risk compliance",
+    "it": "it",
+    "cto": "chief technology officer",
+    "ciso": "chief information security officer",
+    "ceo": "chief executive officer",
+    "coo": "chief operating officer",
+    "cfo": "chief financial officer",
+    "cio": "chief information officer",
+    "dpo": "data protection officer",
+    "geschäftsführer": "managing director",
+    "gf": "managing director",
+    "leiter": "head",
+    "leiterin": "head"
+  },
+  "seniority": [
+    [
+      "intern",
+      [
+        "intern",
+        "student",
+        "working student",
+        "werkstudent"
+      ]
+    ],
+    [
+      "vp",
+      [
+        "vice president"
+      ]
+    ],
+    [
+      "c_level",
+      [
+        "chief",
+        "founder",
+        "co-founder",
+        "cofounder",
+        "owner",
+        "managing director",
+        "president"
+      ]
+    ],
+    [
+      "director",
+      [
+        "director",
+        "head"
+      ]
+    ],
+    [
+      "manager",
+      [
+        "manager",
+        "lead",
+        "officer"
+      ]
+    ],
+    [
+      "senior_ic",
+      [
+        "senior",
+        "principal",
+        "staff"
+      ]
+    ],
+    [
+      "ic",
+      [
+        "engineer",
+        "analyst",
+        "specialist",
+        "associate",
+        "consultant",
+        "developer",
+        "admin",
+        "coordinator"
+      ]
+    ]
+  ],
+  "department": [
+    [
+      "security",
+      [
+        "security",
+        "risk",
+        "compliance",
+        "governance",
+        "privacy",
+        "data protection",
+        "audit"
+      ]
+    ],
+    [
+      "engineering",
+      [
+        "engineer",
+        "technology",
+        "developer",
+        "devops",
+        "platform",
+        "infrastructure",
+        " sre "
+      ]
+    ],
+    [
+      "it",
+      [
+        " it ",
+        "systems",
+        "information officer",
+        "helpdesk"
+      ]
+    ],
+    [
+      "finance",
+      [
+        "finance",
+        "financial",
+        "controller",
+        "accounting"
+      ]
+    ],
+    [
+      "operations",
+      [
+        "operations",
+        "operating"
+      ]
+    ],
+    [
+      "legal",
+      [
+        "legal",
+        "counsel",
+        "lawyer"
+      ]
+    ],
+    [
+      "sales",
+      [
+        "sales",
+        "account executive",
+        "business development",
+        "revenue"
+      ]
+    ],
+    [
+      "marketing",
+      [
+        "marketing",
+        "growth",
+        "brand",
+        "content"
+      ]
+    ],
+    [
+      "people",
+      [
+        "people",
+        " hr ",
+        "human resources",
+        "talent"
+      ]
+    ],
+    [
+      "executive",
+      [
+        "chief executive",
+        "founder",
+        "managing director",
+        "president",
+        "owner"
+      ]
+    ]
+  ],
+  "persona_rules": {
+    "_comment": "persona = f(department, seniority). Compliance software is bought by security/eng/exec leaders and championed by security/IT managers.",
+    "economic_buyer": {
+      "departments": [
+        "security",
+        "engineering",
+        "executive",
+        "finance",
+        "operations",
+        "it"
+      ],
+      "seniority": [
+        "c_level",
+        "vp"
+      ]
+    },
+    "champion": {
+      "departments": [
+        "security",
+        "engineering",
+        "it",
+        "operations",
+        "legal"
+      ],
+      "seniority": [
+        "director",
+        "manager"
+      ]
+    },
+    "technical_evaluator": {
+      "departments": [
+        "security",
+        "engineering",
+        "it"
+      ],
+      "seniority": [
+        "senior_ic",
+        "ic"
+      ]
+    }
+  }
+}

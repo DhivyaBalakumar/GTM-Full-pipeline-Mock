@@ -1,0 +1,257 @@
+{
+  "ledgerline.com": {
+    "name": "Ledgerline",
+    "employees": 85,
+    "industry": "Fintech",
+    "hq_country": "GB",
+    "hq_city": "London",
+    "funding_stage": "Series A",
+    "tech_stack": [
+      "GCP",
+      "Jira"
+    ]
+  },
+  "medicodex.health": {
+    "name": "Medicodex",
+    "employees": 220,
+    "industry": "Healthtech",
+    "hq_country": "NL",
+    "hq_city": "Amsterdam",
+    "funding_stage": "Series B",
+    "tech_stack": [
+      "Azure",
+      "Okta"
+    ]
+  },
+  "cloudfjord.io": {
+    "name": "Cloudfjord",
+    "employees": 60,
+    "industry": "SaaS",
+    "hq_country": "SE",
+    "hq_city": "Stockholm",
+    "funding_stage": "Seed",
+    "tech_stack": [
+      "AWS",
+      "Jira"
+    ]
+  },
+  "brightpath.ai": {
+    "name": "Brightpath Analytics",
+    "employees": 310,
+    "industry": "SaaS",
+    "hq_country": "US",
+    "hq_city": "Austin",
+    "funding_stage": "Series C",
+    "tech_stack": [
+      "AWS",
+      "Okta",
+      "Jira"
+    ]
+  },
+  "alpenwerk.at": {
+    "name": "Alpenwerk Software",
+    "employees": 45,
+    "industry": "SaaS",
+    "hq_country": "AT",
+    "hq_city": "Vienna",
+    "funding_stage": "Seed",
+    "tech_stack": [
+      "Azure"
+    ]
+  },
+  "helvetiadata.ch": {
+    "name": "Helvetia Data",
+    "employees": 130,
+    "industry": "SaaS",
+    "hq_country": "CH",
+    "hq_city": "Zurich",
+    "funding_stage": "Series A",
+    "tech_stack": [
+      "GCP",
+      "Okta"
+    ]
+  },
+  "paystreamlabs.com": {
+    "name": "Paystream Labs",
+    "employees": 95,
+    "industry": "Fintech",
+    "hq_country": "US",
+    "hq_city": "New York",
+    "funding_stage": "Series A",
+    "tech_stack": [
+      "AWS",
+      "Jira"
+    ]
+  },
+  "shopkite.com": {
+    "name": "Shopkite",
+    "employees": 180,
+    "industry": "E-commerce",
+    "hq_country": "DE",
+    "hq_city": "Hamburg",
+    "funding_stage": "Series B",
+    "tech_stack": [
+      "GCP"
+    ]
+  },
+  "insurely.eu": {
+    "name": "Insurely",
+    "employees": 260,
+    "industry": "Insurance",
+    "hq_country": "FR",
+    "hq_city": "Paris",
+    "funding_stage": "Series B",
+    "tech_stack": [
+      "Azure",
+      "Jira"
+    ]
+  },
+  "nimbushr.com": {
+    "name": "Nimbus HR",
+    "employees": 35,
+    "industry": "SaaS",
+    "hq_country": "IE",
+    "hq_city": "Dublin",
+    "funding_stage": "Seed",
+    "tech_stack": [
+      "AWS",
+      "Okta"
+    ]
+  },
+  "quantora.io": {
+    "name": "Quantora",
+    "employees": 1500,
+    "industry": "Fintech",
+    "hq_country": "US",
+    "hq_city": "San Francisco",
+    "funding_stage": "Public",
+    "tech_stack": [
+      "AWS",
+      "GCP",
+      "Okta",
+      "Jira"
+    ]
+  },
+  "tessaract.tech": {
+    "name": "Tessaract Robotics",
+    "employees": 900,
+    "industry": "Manufacturing",
+    "hq_country": "DE",
+    "hq_city": "Stuttgart",
+    "funding_stage": "Private",
+    "tech_stack": [
+      "Azure"
+    ]
+  },
+  "vaultic.dev": {
+    "name": "Vaultic",
+    "employees": 25,
+    "industry": "SaaS",
+    "hq_country": "IN",
+    "hq_city": "Bengaluru",
+    "funding_stage": "Seed",
+    "tech_stack": []
+  },
+  "greenloop.energy": {
+    "name": "Greenloop Energy",
+    "employees": 650,
+    "industry": "Energy",
+    "hq_country": "AU",
+    "hq_city": "Sydney",
+    "funding_stage": "Private",
+    "tech_stack": [
+      "Azure"
+    ]
+  },
+  "mediflow.de": {
+    "name": "Mediflow",
+    "employees": 110,
+    "industry": "Healthtech",
+    "hq_country": "DE",
+    "hq_city": "Cologne",
+    "funding_stage": "Series A",
+    "tech_stack": [
+      "AWS",
+      "Okta"
+    ]
+  },
+  "tradewind.shop": {
+    "name": "Tradewind Commerce",
+    "employees": 75,
+    "industry": "E-commerce",
+    "hq_country": "GB",
+    "hq_city": "Manchester",
+    "funding_stage": "Series A",
+    "tech_stack": [
+      "AWS"
+    ]
+  },
+  "weber-partner.de": {
+    "name": "Kanzlei Weber & Partner",
+    "employees": 18,
+    "industry": "Legal",
+    "hq_country": "DE",
+    "hq_city": "Frankfurt",
+    "funding_stage": "Private",
+    "tech_stack": []
+  },
+  "datahive.io": {
+    "name": "Datahive",
+    "employees": 240,
+    "industry": "SaaS",
+    "hq_country": "SG",
+    "hq_city": "Singapore",
+    "funding_stage": "Series B",
+    "tech_stack": [
+      "AWS",
+      "Okta"
+    ]
+  },
+  "lumenpay.com": {
+    "name": "Lumenpay",
+    "employees": 330,
+    "industry": "Fintech",
+    "hq_country": "BR",
+    "hq_city": "São Paulo",
+    "funding_stage": "Series C",
+    "tech_stack": [
+      "GCP"
+    ]
+  },
+  "riverbank-ins.com": {
+    "name": "Riverbank Insurance",
+    "employees": 3200,
+    "industry": "Insurance",
+    "hq_country": "US",
+    "hq_city": "Chicago",
+    "funding_stage": "Public",
+    "tech_stack": []
+  },
+  "codecraft.studio": {
+    "name": "Codecraft Studio",
+    "employees": 8,
+    "industry": "Agency",
+    "hq_country": "IN",
+    "hq_city": "Pune",
+    "funding_stage": "Bootstrapped",
+    "tech_stack": []
+  },
+  "polarishealth.ch": {
+    "name": "Polaris Health",
+    "employees": 90,
+    "industry": "Healthtech",
+    "hq_country": "CH",
+    "hq_city": "Basel",
+    "funding_stage": "Series A",
+    "tech_stack": []
+  },
+  "stackwise.io": {
+    "name": "Stackwise",
+    "employees": 120,
+    "industry": "SaaS",
+    "hq_country": "US",
+    "hq_city": "Seattle",
+    "funding_stage": "Series B",
+    "tech_stack": []
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "_comment": "Single source of truth for every business rule in the pipeline. Change rules here, not in code.",
+
+  "seller": {
+    "name": "NorthStar Compliance (fictional)",
+    "product": "Compliance automation for SOC 2 / ISO 27001 / GDPR",
+    "run_date": "2026-11-27"
+  },
+
+  "source_priority": {
+    "_comment": "Higher = more trusted when two records disagree on a field (survivorship). First-party, self-reported data beats scraped data.",
+    "product_signups": 100,
+    "hubspot_forms": 90,
+    "webinar_attendees": 70,
+    "event_scans": 60,
+    "apollo_export": 50,
+    "linkedin_salesnav": 40
+  },
+
+  "dedupe": {
+    "fuzzy_name_threshold": 0.88,
+    "require_same_company_for_fuzzy": true
+  },
+
+  "enrichment": {
+    "_comment": "Waterfall: try providers in order, stop at the first one that returns a value for each field. Costs are mock credits.",
+    "company_providers": [
+      {"name": "provider_a", "file": "data/reference/enrichment_provider_a.json", "cost_per_lookup": 1},
+      {"name": "provider_b", "file": "data/reference/enrichment_provider_b.json", "cost_per_lookup": 2}
+    ],
+    "email_verifier": {"name": "verifier_x", "file": "data/reference/email_verifier.json", "cost_per_lookup": 0.5},
+    "credit_budget": 400
+  },
+
+  "icp": {
+    "_comment": "Ideal Customer Profile: who we sell to.",
+    "employees_sweet_spot": [50, 500],
+    "employees_acceptable": [20, 2000],
+    "target_industries": ["SaaS", "Fintech", "Healthtech"],
+    "secondary_industries": ["E-commerce", "Insurance", "Logistics"],
+    "target_regions": ["DACH", "EU-Other", "NA"],
+    "tech_signals": ["AWS", "GCP", "Azure", "Okta", "Jira"]
+  },
+
+  "scoring": {
+    "_comment": "Fit (who they are, max 60) + Intent (what they did, max 40) = 100.",
+    "fit": {
+      "employees_sweet_spot": 20,
+      "employees_acceptable": 10,
+      "industry_target": 15,
+      "industry_secondary": 7,
+      "region_target": 10,
+      "tech_signal_each": 2,
+      "tech_signal_max": 5,
+      "persona_economic_buyer": 10,
+      "persona_champion": 8,
+      "persona_technical_evaluator": 5,
+      "persona_end_user": 2
+    },
+    "intent": {
+      "demo_request": 25,
+      "pricing_page": 18,
+      "product_signup_activated": 20,
+      "product_signup": 10,
+      "webinar_attended": 10,
+      "webinar_registered": 4,
+      "event_scan": 8,
+      "content_download": 5,
+      "half_life_days": 30,
+      "max": 40
+    },
+    "grades": {"A": 75, "B": 55, "C": 35}
+  },
+
+  "lifecycle": {
+    "_comment": "Rule order matters; first match wins.",
+    "sql_signals": ["demo_request"],
+    "mql_min_score": 60,
+    "mql_min_intent": 10,
+    "lead_min_score": 30
+  },
+
+  "routing": {
+    "_comment": "Territory-based round robin. Only A/B-grade or hand-raisers get a human owner; the rest go to the nurture queue.",
+    "territories": {
+      "DACH": ["anna.keller@northstar.example", "lukas.brandt@northstar.example"],
+      "EU-Other": ["sofia.marin@northstar.example"],
+      "NA": ["jake.turner@northstar.example", "maya.chen@northstar.example"],
+      "APAC": ["arjun.rao@northstar.example"],
+      "Other": ["arjun.rao@northstar.example"]
+    },
+    "nurture_queue": "marketing-nurture@northstar.example"
+  },
+
+  "crm": {
+    "db_path": "output/crm.sqlite",
+    "_comment_protected": "Fields a sales rep may have edited by hand: the pipeline fills them only if empty.",
+    "protected_fields": ["owner", "phone", "title"],
+    "lifecycle_order": ["prospect", "subscriber", "lead", "mql", "sql", "opportunity", "customer"]
+  }
+}

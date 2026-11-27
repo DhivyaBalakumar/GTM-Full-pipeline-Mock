@@ -1,0 +1,501 @@
+{
+ "provider_a:alpenwerk.at": {
+  "employees": 45,
+  "funding_stage": "Seed",
+  "hq_city": "Vienna",
+  "hq_country": "AT",
+  "industry": "SaaS",
+  "name": "Alpenwerk Software",
+  "tech_stack": [
+   "Azure"
+  ]
+ },
+ "provider_a:brightpath.ai": {
+  "employees": 310,
+  "funding_stage": "Series C",
+  "hq_city": "Austin",
+  "hq_country": "US",
+  "industry": "SaaS",
+  "name": "Brightpath Analytics",
+  "tech_stack": [
+   "AWS",
+   "Okta",
+   "Jira"
+  ]
+ },
+ "provider_a:carenest.co": null,
+ "provider_a:cloudfjord.io": {
+  "employees": 60,
+  "funding_stage": "Seed",
+  "hq_city": "Stockholm",
+  "hq_country": "SE",
+  "industry": "SaaS",
+  "name": "Cloudfjord",
+  "tech_stack": [
+   "AWS",
+   "Jira"
+  ]
+ },
+ "provider_a:codecraft.studio": {
+  "employees": 8,
+  "funding_stage": "Bootstrapped",
+  "hq_city": "Pune",
+  "hq_country": "IN",
+  "industry": "Agency",
+  "name": "Codecraft Studio",
+  "tech_stack": []
+ },
+ "provider_a:datahive.io": {
+  "employees": 240,
+  "funding_stage": "Series B",
+  "hq_city": "Singapore",
+  "hq_country": "SG",
+  "industry": "SaaS",
+  "name": "Datahive",
+  "tech_stack": [
+   "AWS",
+   "Okta"
+  ]
+ },
+ "provider_a:freightly.io": null,
+ "provider_a:greenloop.energy": {
+  "employees": 650,
+  "funding_stage": "Private",
+  "hq_city": "Sydney",
+  "hq_country": "AU",
+  "industry": "Energy",
+  "name": "Greenloop Energy",
+  "tech_stack": [
+   "Azure"
+  ]
+ },
+ "provider_a:helvetiadata.ch": {
+  "employees": 130,
+  "funding_stage": "Series A",
+  "hq_city": "Zurich",
+  "hq_country": "CH",
+  "industry": "SaaS",
+  "name": "Helvetia Data",
+  "tech_stack": [
+   "GCP",
+   "Okta"
+  ]
+ },
+ "provider_a:insurely.eu": {
+  "employees": 260,
+  "funding_stage": "Series B",
+  "hq_city": "Paris",
+  "hq_country": "FR",
+  "industry": "Insurance",
+  "name": "Insurely",
+  "tech_stack": [
+   "Azure",
+   "Jira"
+  ]
+ },
+ "provider_a:kuberapay.io": null,
+ "provider_a:ledgerline.com": {
+  "employees": 85,
+  "funding_stage": "Series A",
+  "hq_city": "London",
+  "hq_country": "GB",
+  "industry": "Fintech",
+  "name": "Ledgerline",
+  "tech_stack": [
+   "GCP",
+   "Jira"
+  ]
+ },
+ "provider_a:lumenpay.com": {
+  "employees": 330,
+  "funding_stage": "Series C",
+  "hq_city": "S\u00e3o Paulo",
+  "hq_country": "BR",
+  "industry": "Fintech",
+  "name": "Lumenpay",
+  "tech_stack": [
+   "GCP"
+  ]
+ },
+ "provider_a:medicodex.health": {
+  "employees": 220,
+  "funding_stage": "Series B",
+  "hq_city": "Amsterdam",
+  "hq_country": "NL",
+  "industry": "Healthtech",
+  "name": "Medicodex",
+  "tech_stack": [
+   "Azure",
+   "Okta"
+  ]
+ },
+ "provider_a:mediflow.de": {
+  "employees": 110,
+  "funding_stage": "Series A",
+  "hq_city": "Cologne",
+  "hq_country": "DE",
+  "industry": "Healthtech",
+  "name": "Mediflow",
+  "tech_stack": [
+   "AWS",
+   "Okta"
+  ]
+ },
+ "provider_a:nimbushr.com": {
+  "employees": 35,
+  "funding_stage": "Seed",
+  "hq_city": "Dublin",
+  "hq_country": "IE",
+  "industry": "SaaS",
+  "name": "Nimbus HR",
+  "tech_stack": [
+   "AWS",
+   "Okta"
+  ]
+ },
+ "provider_a:orbitly.app": null,
+ "provider_a:paystreamlabs.com": {
+  "employees": 95,
+  "funding_stage": "Series A",
+  "hq_city": "New York",
+  "hq_country": "US",
+  "industry": "Fintech",
+  "name": "Paystream Labs",
+  "tech_stack": [
+   "AWS",
+   "Jira"
+  ]
+ },
+ "provider_a:pixelmint.agency": null,
+ "provider_a:polarishealth.ch": {
+  "employees": 90,
+  "funding_stage": "Series A",
+  "hq_city": "Basel",
+  "hq_country": "CH",
+  "industry": "Healthtech",
+  "name": "Polaris Health",
+  "tech_stack": []
+ },
+ "provider_a:quantora.io": {
+  "employees": 1500,
+  "funding_stage": "Public",
+  "hq_city": "San Francisco",
+  "hq_country": "US",
+  "industry": "Fintech",
+  "name": "Quantora",
+  "tech_stack": [
+   "AWS",
+   "GCP",
+   "Okta",
+   "Jira"
+  ]
+ },
+ "provider_a:riverbank-ins.com": {
+  "employees": 3200,
+  "funding_stage": "Public",
+  "hq_city": "Chicago",
+  "hq_country": "US",
+  "industry": "Insurance",
+  "name": "Riverbank Insurance",
+  "tech_stack": []
+ },
+ "provider_a:shopkite.com": {
+  "employees": 180,
+  "funding_stage": "Series B",
+  "hq_city": "Hamburg",
+  "hq_country": "DE",
+  "industry": "E-commerce",
+  "name": "Shopkite",
+  "tech_stack": [
+   "GCP"
+  ]
+ },
+ "provider_a:tessaract.tech": {
+  "employees": 900,
+  "funding_stage": "Private",
+  "hq_city": "Stuttgart",
+  "hq_country": "DE",
+  "industry": "Manufacturing",
+  "name": "Tessaract Robotics",
+  "tech_stack": [
+   "Azure"
+  ]
+ },
+ "provider_a:tradewind.shop": {
+  "employees": 75,
+  "funding_stage": "Series A",
+  "hq_city": "Manchester",
+  "hq_country": "GB",
+  "industry": "E-commerce",
+  "name": "Tradewind Commerce",
+  "tech_stack": [
+   "AWS"
+  ]
+ },
+ "provider_a:vaultic.dev": {
+  "employees": 25,
+  "funding_stage": "Seed",
+  "hq_city": "Bengaluru",
+  "hq_country": "IN",
+  "industry": "SaaS",
+  "name": "Vaultic",
+  "tech_stack": []
+ },
+ "provider_a:weber-partner.de": {
+  "employees": 18,
+  "funding_stage": "Private",
+  "hq_city": "Frankfurt",
+  "hq_country": "DE",
+  "industry": "Legal",
+  "name": "Kanzlei Weber & Partner",
+  "tech_stack": []
+ },
+ "provider_a:zentrix.de": null,
+ "provider_b:alpenwerk.at": null,
+ "provider_b:brightpath.ai": null,
+ "provider_b:carenest.co": null,
+ "provider_b:cloudfjord.io": {
+  "company_name": "Cloudfjord",
+  "country_code": "SE",
+  "headcount": 62,
+  "revenue_band": "$5M-$20M",
+  "sector": "SaaS",
+  "technologies": [
+   "AWS",
+   "Jira"
+  ]
+ },
+ "provider_b:codecraft.studio": null,
+ "provider_b:datahive.io": null,
+ "provider_b:freightly.io": {
+  "company_name": "Freightly",
+  "country_code": "PL",
+  "headcount": 355,
+  "revenue_band": "$100M+",
+  "sector": "Logistics",
+  "technologies": [
+   "AWS"
+  ]
+ },
+ "provider_b:greenloop.energy": null,
+ "provider_b:helvetiadata.ch": null,
+ "provider_b:insurely.eu": null,
+ "provider_b:kuberapay.io": {
+  "company_name": "Kubera Pay",
+  "country_code": "DE",
+  "headcount": 125,
+  "revenue_band": "<$5M",
+  "sector": "Fintech",
+  "technologies": [
+   "AWS",
+   "Okta",
+   "Jira"
+  ]
+ },
+ "provider_b:ledgerline.com": null,
+ "provider_b:lumenpay.com": null,
+ "provider_b:medicodex.health": {
+  "company_name": "Medicodex",
+  "country_code": "NL",
+  "headcount": 216,
+  "revenue_band": "$5M-$20M",
+  "sector": "Healthtech",
+  "technologies": [
+   "Azure",
+   "Okta"
+  ]
+ },
+ "provider_b:mediflow.de": {
+  "company_name": "Mediflow",
+  "country_code": "DE",
+  "headcount": 101,
+  "revenue_band": "$5M-$20M",
+  "sector": "Healthtech",
+  "technologies": [
+   "AWS",
+   "Okta"
+  ]
+ },
+ "provider_b:nimbushr.com": null,
+ "provider_b:orbitly.app": {
+  "company_name": "Orbitly",
+  "country_code": "CA",
+  "headcount": 54,
+  "revenue_band": "$5M-$20M",
+  "sector": "SaaS",
+  "technologies": [
+   "GCP",
+   "Jira"
+  ]
+ },
+ "provider_b:paystreamlabs.com": {
+  "company_name": "Paystream Labs",
+  "country_code": "US",
+  "headcount": 83,
+  "revenue_band": "$20M-$100M",
+  "sector": "Fintech",
+  "technologies": [
+   "AWS",
+   "Jira"
+  ]
+ },
+ "provider_b:pixelmint.agency": {
+  "company_name": "Pixelmint Agency",
+  "country_code": "ES",
+  "headcount": 10,
+  "revenue_band": "$20M-$100M",
+  "sector": "Agency",
+  "technologies": []
+ },
+ "provider_b:polarishealth.ch": null,
+ "provider_b:quantora.io": {
+  "company_name": "Quantora",
+  "country_code": "US",
+  "headcount": 1478,
+  "revenue_band": "$100M+",
+  "sector": "Fintech",
+  "technologies": [
+   "AWS",
+   "GCP",
+   "Okta",
+   "Jira"
+  ]
+ },
+ "provider_b:riverbank-ins.com": {
+  "company_name": "Riverbank Insurance",
+  "country_code": "US",
+  "headcount": 3596,
+  "revenue_band": "$20M-$100M",
+  "sector": "Insurance",
+  "technologies": [
+   "Azure",
+   "Okta"
+  ]
+ },
+ "provider_b:shopkite.com": {
+  "company_name": "Shopkite",
+  "country_code": "DE",
+  "headcount": 185,
+  "revenue_band": "$100M+",
+  "sector": "E-commerce",
+  "technologies": [
+   "GCP"
+  ]
+ },
+ "provider_b:tessaract.tech": null,
+ "provider_b:tradewind.shop": null,
+ "provider_b:vaultic.dev": null,
+ "provider_b:weber-partner.de": {
+  "company_name": "Kanzlei Weber & Partner",
+  "country_code": "DE",
+  "headcount": 18,
+  "revenue_band": "<$5M",
+  "sector": "Legal",
+  "technologies": []
+ },
+ "provider_b:zentrix.de": {
+  "company_name": "Zentrix Systems",
+  "country_code": "DE",
+  "headcount": 460,
+  "revenue_band": "<$5M",
+  "sector": "SaaS",
+  "technologies": [
+   "AWS",
+   "Azure",
+   "Okta"
+  ]
+ },
+ "verifier_x:andrew@riverbank-ins.com": "valid",
+ "verifier_x:andrew_zimmermann@mediflow.de": "valid",
+ "verifier_x:arjun@nimbushr.com": "valid",
+ "verifier_x:benjamin.jansen@quantora.io": "valid",
+ "verifier_x:benjamin.tan@insurely.eu": "valid",
+ "verifier_x:christopher@carenest.co": "valid",
+ "verifier_x:christopher@tessaract.tech": "valid",
+ "verifier_x:christopher_patel@paystreamlabs.com": "valid",
+ "verifier_x:clara.smith@datahive.io": "valid",
+ "verifier_x:clara@ledgerline.com": "invalid",
+ "verifier_x:clara@polarishealth.ch": "valid",
+ "verifier_x:clara@vaultic.dev": "valid",
+ "verifier_x:ekowalski@tradewind.shop": "valid",
+ "verifier_x:elias.wagner@insurely.eu": "valid",
+ "verifier_x:elias_weber@weber-partner.de": "catch_all",
+ "verifier_x:elizabeth.klein@kuberapay.io": "valid",
+ "verifier_x:elizabeth@nimbushr.com": "valid",
+ "verifier_x:emma_johnson@paystreamlabs.com": "valid",
+ "verifier_x:ethan_obrien@mediflow.de": "valid",
+ "verifier_x:felix.richter@quantora.io": "valid",
+ "verifier_x:felix.schmidt@helvetiadata.ch": "valid",
+ "verifier_x:felix@riverbank-ins.com": "valid",
+ "verifier_x:felix_garcia@weber-partner.de": "catch_all",
+ "verifier_x:grace.johnson@medicodex.health": "valid",
+ "verifier_x:grace@alpenwerk.at": "valid",
+ "verifier_x:grace@polarishealth.ch": "valid",
+ "verifier_x:hannah.kowalski@orbitly.app": "valid",
+ "verifier_x:hannah.silva@kuberapay.io": "valid",
+ "verifier_x:hannah_schmidt@codecraft.studio": "valid",
+ "verifier_x:ingrid@greenloop.energy": "valid",
+ "verifier_x:ingrid@nimbushr.com": "valid",
+ "verifier_x:ingrid_silva@codecraft.studio": "valid",
+ "verifier_x:isabel@alpenwerk.at": "valid",
+ "verifier_x:isharma@brightpath.ai": "valid",
+ "verifier_x:iwong@zentrix.de": "valid",
+ "verifier_x:jnair@tradewind.shop": "valid",
+ "verifier_x:john.martin77@gmx.de": "valid",
+ "verifier_x:john.nair@insurely.eu": "valid",
+ "verifier_x:john@vaultic.dev": "valid",
+ "verifier_x:john_nowak@shopkite.com": "valid",
+ "verifier_x:jon@riverbank-ins.com": "unknown",
+ "verifier_x:jonas_weber@shopkite.com": "valid",
+ "verifier_x:julia.fischer@lumenpay.com": "valid",
+ "verifier_x:julia.nair@datahive.io": "valid",
+ "verifier_x:katherine.schmidt@datahive.io": "valid",
+ "verifier_x:katherine@greenloop.energy": "valid",
+ "verifier_x:katherine@riverbank-ins.com": "valid",
+ "verifier_x:katherine_wilson@shopkite.com": "valid",
+ "verifier_x:ldevries@tradewind.shop": "valid",
+ "verifier_x:lea.lim@orbitly.app": "valid",
+ "verifier_x:lukas.taylor@kuberapay.io": "valid",
+ "verifier_x:mateo@alpenwerk.at": "valid",
+ "verifier_x:mateo@carenest.co": "valid",
+ "verifier_x:maximilian@carenest.co": "valid",
+ "verifier_x:maximilian@freightly.io": "valid",
+ "verifier_x:maximilian_zimmermann@paystreamlabs.com": "invalid",
+ "verifier_x:mdevries@zentrix.de": "valid",
+ "verifier_x:meera.tan@kuberapay.io": "valid",
+ "verifier_x:meera.wong@lumenpay.com": "valid",
+ "verifier_x:michael.novak@medicodex.health": "valid",
+ "verifier_x:michael@polarishealth.ch": "valid",
+ "verifier_x:michael@tessaract.tech": "valid",
+ "verifier_x:mmurphy@brightpath.ai": "valid",
+ "verifier_x:mmurphy@cloudfjord.io": "valid",
+ "verifier_x:mnovak@zentrix.de": "valid",
+ "verifier_x:noah_nowak@mediflow.de": "valid",
+ "verifier_x:ntan@brightpath.ai": "valid",
+ "verifier_x:olivia.davies@lumenpay.com": "valid",
+ "verifier_x:omar.patel@lumenpay.com": "valid",
+ "verifier_x:omar@ledgerline.com": "valid",
+ "verifier_x:omar@polarishealth.ch": "valid",
+ "verifier_x:onair@tradewind.shop": "valid",
+ "verifier_x:oskar.davies@orbitly.app": "valid",
+ "verifier_x:priyanka.bauer@helvetiadata.ch": "valid",
+ "verifier_x:priyanka@freightly.io": "valid",
+ "verifier_x:rahul@alpenwerk.at": "valid",
+ "verifier_x:robert.taylor63@gmail.com": "risky",
+ "verifier_x:robert_iyer@mediflow.de": "valid",
+ "verifier_x:robert_schmidt@pixelmint.agency": "catch_all",
+ "verifier_x:samuel.dubois@lumenpay.com": "valid",
+ "verifier_x:samuel@greenloop.energy": "valid",
+ "verifier_x:sevans@cloudfjord.io": "invalid",
+ "verifier_x:sofia@greenloop.energy": "valid",
+ "verifier_x:thomas.wilson@orbitly.app": "valid",
+ "verifier_x:thomas@alpenwerk.at": "valid",
+ "verifier_x:thomas@greenloop.energy": "valid",
+ "verifier_x:vikram.silva@kuberapay.io": "valid",
+ "verifier_x:vikram@ledgerline.com": "valid",
+ "verifier_x:william.taylor@helvetiadata.ch": "valid",
+ "verifier_x:william@freightly.io": "valid",
+ "verifier_x:william@riverbank-ins.com": "valid",
+ "verifier_x:william@tessaract.tech": "valid",
+ "verifier_x:wjansen@cloudfjord.io": "valid"
+}

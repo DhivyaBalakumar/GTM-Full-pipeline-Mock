@@ -1,0 +1,42 @@
+{
+  "_comment": "alias (lowercase) -> ISO-3166 alpha-2. Region and dial code per ISO2 below.",
+  "aliases": {
+    "germany": "DE", "deutschland": "DE", "de": "DE", "ger": "DE",
+    "austria": "AT", "österreich": "AT", "oesterreich": "AT", "at": "AT",
+    "switzerland": "CH", "schweiz": "CH", "suisse": "CH", "ch": "CH",
+    "united states": "US", "united states of america": "US", "usa": "US", "us": "US", "u.s.": "US", "u.s.a.": "US", "america": "US",
+    "canada": "CA", "ca": "CA",
+    "united kingdom": "GB", "uk": "GB", "u.k.": "GB", "great britain": "GB", "england": "GB", "gb": "GB",
+    "netherlands": "NL", "the netherlands": "NL", "holland": "NL", "nl": "NL",
+    "france": "FR", "fr": "FR",
+    "spain": "ES", "españa": "ES", "es": "ES",
+    "sweden": "SE", "se": "SE",
+    "poland": "PL", "pl": "PL",
+    "ireland": "IE", "ie": "IE",
+    "india": "IN", "in": "IN", "bharat": "IN",
+    "singapore": "SG", "sg": "SG",
+    "australia": "AU", "au": "AU",
+    "brazil": "BR", "brasil": "BR", "br": "BR",
+    "united arab emirates": "AE", "uae": "AE", "ae": "AE"
+  },
+  "countries": {
+    "DE": {"name": "Germany", "region": "DACH", "dial": "49"},
+    "AT": {"name": "Austria", "region": "DACH", "dial": "43"},
+    "CH": {"name": "Switzerland", "region": "DACH", "dial": "41"},
+    "US": {"name": "United States", "region": "NA", "dial": "1"},
+    "CA": {"name": "Canada", "region": "NA", "dial": "1"},
+    "GB": {"name": "United Kingdom", "region": "EU-Other", "dial": "44"},
+    "NL": {"name": "Netherlands", "region": "EU-Other", "dial": "31"},
+    "FR": {"name": "France", "region": "EU-Other", "dial": "33"},
+    "ES": {"name": "Spain", "region": "EU-Other", "dial": "34"},
+    "SE": {"name": "Sweden", "region": "EU-Other", "dial": "46"},
+    "PL": {"name": "Poland", "region": "EU-Other", "dial": "48"},
+    "IE": {"name": "Ireland", "region": "EU-Other", "dial": "353"},
+    "IN": {"name": "India", "region": "APAC", "dial": "91"},
+    "SG": {"name": "Singapore", "region": "APAC", "dial": "65"},
+    "AU": {"name": "Australia", "region": "APAC", "dial": "61"},
+    "BR": {"name": "Brazil", "region": "Other", "dial": "55"},
+    "AE": {"name": "United Arab Emirates", "region": "Other", "dial": "971"}
+  },
+  "gdpr_countries": ["DE", "AT", "CH", "GB", "NL", "FR", "ES", "SE", "PL", "IE"]
+}

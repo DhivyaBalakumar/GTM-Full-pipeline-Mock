@@ -1,0 +1,29 @@
+Company Domain Name,Name,Number of Employees,Industry,Country/Region,ICP Tier,Tech Stack,Funding Stage
+brightpath.ai,Brightpath Analytics,310,SaaS,US,Tier 1,AWS;Okta;Jira,Series C
+medicodex.health,Medicodex,220,Healthtech,NL,Tier 1,Azure;Okta,Series B
+insurely.eu,Insurely,260,Insurance,FR,Tier 2,Azure;Jira,Series B
+paystreamlabs.com,Paystream Labs,95,Fintech,US,Tier 1,AWS;Jira,Series A
+zentrix.de,Zentrix Systems,460,SaaS,DE,Tier 1,AWS;Azure;Okta,
+polarishealth.ch,Polaris Health,90,Healthtech,CH,Tier 1,,Series A
+nimbushr.com,Nimbus HR,35,SaaS,IE,Tier 2,AWS;Okta,Seed
+mediflow.de,Mediflow,110,Healthtech,DE,Tier 1,AWS;Okta,Series A
+helvetiadata.ch,Helvetia Data,130,SaaS,CH,Tier 1,GCP;Okta,Series A
+orbitly.app,Orbitly,54,SaaS,CA,Tier 1,GCP;Jira,
+kuberapay.io,Kubera Pay,125,Fintech,DE,Tier 1,AWS;Okta;Jira,
+cloudfjord.io,Cloudfjord,60,SaaS,SE,Tier 1,AWS;Jira,Seed
+ledgerline.com,Ledgerline,85,Fintech,GB,Tier 1,GCP;Jira,Series A
+carenest.co,Carenest,66,Healthtech,US,Tier 1,,
+lumenpay.com,Lumenpay,330,Fintech,BR,Tier 2,GCP,Series C
+alpenwerk.at,Alpenwerk Software,45,SaaS,AT,Tier 2,Azure,Seed
+freightly.io,Freightly,355,Logistics,PL,Tier 2,AWS,
+shopkite.com,Shopkite,180,E-commerce,DE,Tier 2,GCP,Series B
+quantora.io,Quantora,1500,Fintech,US,Tier 2,AWS;GCP;Okta;Jira,Public
+tradewind.shop,Tradewind Commerce,75,E-commerce,GB,Tier 2,AWS,Series A
+datahive.io,Datahive,240,SaaS,SG,Tier 2,AWS;Okta,Series B
+riverbank-ins.com,Riverbank Insurance,3200,Insurance,US,Tier 3,Azure;Okta,Public
+tessaract.tech,Tessaract Robotics,900,Manufacturing,DE,Non-ICP,Azure,Private
+greenloop.energy,Greenloop Energy,650,Energy,AU,Non-ICP,Azure,Private
+vaultic.dev,Vaultic,25,SaaS,IN,Tier 2,,Seed
+weber-partner.de,Kanzlei Weber & Partner,18,Legal,DE,Non-ICP,,Private
+codecraft.studio,Codecraft Studio,8,Agency,IN,Non-ICP,,Bootstrapped
+pixelmint.agency,Pixelmint Agency,10,Agency,ES,Non-ICP,,

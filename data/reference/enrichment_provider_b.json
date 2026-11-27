@@ -1,0 +1,163 @@
+{
+  "kuberapay.io": {
+    "company_name": "Kubera Pay",
+    "headcount": 125,
+    "sector": "Fintech",
+    "country_code": "DE",
+    "revenue_band": "<$5M",
+    "technologies": [
+      "AWS",
+      "Okta",
+      "Jira"
+    ]
+  },
+  "medicodex.health": {
+    "company_name": "Medicodex",
+    "headcount": 216,
+    "sector": "Healthtech",
+    "country_code": "NL",
+    "revenue_band": "$5M-$20M",
+    "technologies": [
+      "Azure",
+      "Okta"
+    ]
+  },
+  "cloudfjord.io": {
+    "company_name": "Cloudfjord",
+    "headcount": 62,
+    "sector": "SaaS",
+    "country_code": "SE",
+    "revenue_band": "$5M-$20M",
+    "technologies": [
+      "AWS",
+      "Jira"
+    ]
+  },
+  "zentrix.de": {
+    "company_name": "Zentrix Systems",
+    "headcount": 460,
+    "sector": "SaaS",
+    "country_code": "DE",
+    "revenue_band": "<$5M",
+    "technologies": [
+      "AWS",
+      "Azure",
+      "Okta"
+    ]
+  },
+  "paystreamlabs.com": {
+    "company_name": "Paystream Labs",
+    "headcount": 83,
+    "sector": "Fintech",
+    "country_code": "US",
+    "revenue_band": "$20M-$100M",
+    "technologies": [
+      "AWS",
+      "Jira"
+    ]
+  },
+  "shopkite.com": {
+    "company_name": "Shopkite",
+    "headcount": 185,
+    "sector": "E-commerce",
+    "country_code": "DE",
+    "revenue_band": "$100M+",
+    "technologies": [
+      "GCP"
+    ]
+  },
+  "freightly.io": {
+    "company_name": "Freightly",
+    "headcount": 355,
+    "sector": "Logistics",
+    "country_code": "PL",
+    "revenue_band": "$100M+",
+    "technologies": [
+      "AWS"
+    ]
+  },
+  "quantora.io": {
+    "company_name": "Quantora",
+    "headcount": 1478,
+    "sector": "Fintech",
+    "country_code": "US",
+    "revenue_band": "$100M+",
+    "technologies": [
+      "AWS",
+      "GCP",
+      "Okta",
+      "Jira"
+    ]
+  },
+  "pixelmint.agency": {
+    "company_name": "Pixelmint Agency",
+    "headcount": 10,
+    "sector": "Agency",
+    "country_code": "ES",
+    "revenue_band": "$20M-$100M",
+    "technologies": []
+  },
+  "orbitly.app": {
+    "company_name": "Orbitly",
+    "headcount": 54,
+    "sector": "SaaS",
+    "country_code": "CA",
+    "revenue_band": "$5M-$20M",
+    "technologies": [
+      "GCP",
+      "Jira"
+    ]
+  },
+  "mediflow.de": {
+    "company_name": "Mediflow",
+    "headcount": 101,
+    "sector": "Healthtech",
+    "country_code": "DE",
+    "revenue_band": "$5M-$20M",
+    "technologies": [
+      "AWS",
+      "Okta"
+    ]
+  },
+  "securon.io": {
+    "company_name": "Securon",
+    "headcount": 164,
+    "sector": "Security",
+    "country_code": "US",
+    "revenue_band": "$5M-$20M",
+    "technologies": [
+      "AWS"
+    ]
+  },
+  "weber-partner.de": {
+    "company_name": "Kanzlei Weber & Partner",
+    "headcount": 18,
+    "sector": "Legal",
+    "country_code": "DE",
+    "revenue_band": "<$5M",
+    "technologies": []
+  },
+  "riverbank-ins.com": {
+    "company_name": "Riverbank Insurance",
+    "headcount": 3596,
+    "sector": "Insurance",
+    "country_code": "US",
+    "revenue_band": "$20M-$100M",
+    "technologies": [
+      "Azure",
+      "Okta"
+    ]
+  },
+  "stackwise.io": {
+    "company_name": "Stackwise",
+    "headcount": 104,
+    "sector": "SaaS",
+    "country_code": "US",
+    "revenue_band": "<$5M",
+    "technologies": [
+      "AWS",
+      "Okta",
+      "Jira"
+    ]
+  }
+}
